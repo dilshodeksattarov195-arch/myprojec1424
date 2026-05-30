@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionsrocess",
+        "uuid": 7298000,
+        "checksum": "8cr1ke"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
